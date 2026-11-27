@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async';
 
 const SITE_NAME = "DB's Workouts";
 const DEFAULT_DESC = 'Workout and nutrition planning with Personal access and a PT Pro client coaching workspace.';
-const DEFAULT_IMAGE = 'https://app.dbworkouts.co.uk/pics/homepage-preview.png';
+const DEFAULT_IMAGE = 'https://app.dbworkouts.co.uk/pics/homepage-preview-v2.png';
 
 export default function SEO({
   title,
